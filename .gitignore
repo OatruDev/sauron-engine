@@ -29,3 +29,6 @@ manafox.db
 # Opcional: Si tu carpeta de fotos RLHF se vuelve muy pesada (+1GB),
 # quita el '#' de la línea de abajo para ignorarla también.
 # dataset_rlhf/
+
+# Gradio local certificates / session data
+.gradio/

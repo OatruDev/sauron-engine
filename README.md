@@ -49,6 +49,9 @@ sauron-engine/
 - Python 3, with `faiss`, `opencv-python`, `easyocr`, `sentence-transformers`,
   `rapidfuzz`, `gradio`, `pandas`, `numpy` and `Pillow`.
 - A prebuilt `sauron_database.pkl` (card index) in the repository root.
+  **This file is not included in the repository** (it is listed in
+  `.gitignore`, together with other heavy model/database files): build
+  or update it locally with `sauron_updater.py` before running the app.
 - A GPU is strongly recommended: EasyOCR and CLIP run noticeably slower on CPU.
 
 ## Status
